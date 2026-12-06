@@ -1,0 +1,16 @@
+{
+  "name": "jeffs-cocktails",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "icons": "node scripts/icons.mjs",
+    "dev": "vite --host 127.0.0.1 --port 43128 --strictPort",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 43128 --strictPort"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^6.4.1"
+  }
+}

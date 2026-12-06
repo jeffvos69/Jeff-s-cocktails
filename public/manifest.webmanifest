@@ -1,0 +1,16 @@
+{
+  "name": "Jeff's Cocktails",
+  "short_name": "Cocktails",
+  "description": "Cocktail recipes, a bar checklist, and a shopping list.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#18453B",
+  "theme_color": "#18453B",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
